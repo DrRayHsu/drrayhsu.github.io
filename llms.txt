@@ -5,6 +5,7 @@
 ## Key pages
 
 - Home: https://drrayhsu.github.io/
+- Consulting (private consulting for established artists and professionals): https://drrayhsu.github.io/consulting.html
 - How Hsu Advisory runs a human evaluation (worked example): https://drrayhsu.github.io/evaluation.html
 - Writing, AI for the People (Substack): https://aiforthepeople.substack.com/
 - Relating to Machines, a public research series on human-AI relationships: https://drrayhsu.github.io/relating-to-machines.html
