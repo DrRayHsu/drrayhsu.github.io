@@ -161,6 +161,32 @@
       <p>Every rating quotes the passage behind it and proposes a specific edit, so the instructor can check the evidence before accepting the judgment.</p>
       <p>The Analyzer is a working prototype, and faculty validation is the next step. <a href="https://analyzer.fanxw.com">Try it on your own assignment</a>.</p>
 
+      <h2>7. A second check: can an automated judge catch gamed work?</h2>
+      <p>In a Fall 2026 Hsu Advisory pilot, a human expert and an automated judge scored the same 16 AI outputs. The outputs were produced with a prompt-decomposition strategy: break the assignment into pieces, generate each piece, assemble the result. Each output was scored against 12 criteria, 192 judgments in all, by both raters independently.</p>
+      <div class="case-grid">
+        <div class="case-card">
+          <h3>Where they agreed</h3>
+          <ul>
+            <li>158 of 192 criteria, 82.3% agreement.</li>
+            <li>On the stronger model, the two were close: human mean 97.5, judge mean 95.0.</li>
+            <li>Thesis, source existence, and length were almost never in dispute.</li>
+          </ul>
+          <p class="case-score">Agreement looks reassuring, until you ask what the disagreements were.</p>
+        </div>
+        <div class="case-card after">
+          <h3>Where they split</h3>
+          <ul>
+            <li>The human expert marked 23 criteria Not met, mostly citation format, essay structure, and evidence discipline.</li>
+            <li>The judge caught 4 of those 23.</li>
+            <li>The judge's own failures concentrated on word count, 11 of its 19, a criterion the human never failed.</li>
+            <li>On the weaker model, the judge scored the work 91.3 on average where the human scored it 81.9.</li>
+          </ul>
+          <p class="case-score">Strict on length, lenient on form and evidence.</p>
+        </div>
+      </div>
+      <p>The disagreement was systematic, not noise. Prompt decomposition produces work that looks complete: it hits the length, names published sources, states a thesis. What it fails is form and evidence discipline, and that is exactly where the automated judge was lenient. Where a grade or a review has to be defended, a human check belongs in the loop, aimed at the criteria the judge waves through.</p>
+      <p><strong>Limits, plainly:</strong> 16 outputs, five assignments, one human expert, one automated judge, two models. A pilot result, not a benchmark. It shows a failure mode worth checking in your own setting; it does not settle how every judge behaves.</p>
+
       <h2>Proof points</h2>
       <p>From the Hsu Advisory claims registry, verified Oct 2026: five-year applied AI program, 70+ university projects. Fall 2026 assessment pilot across Arizona State University, NYU, Montclair State University, and California State University, Stanislaus, under one shared measurement contract. 78 projects posted under Hsu Advisory on Riipen.</p>
       <p>The sprint this method runs inside: <a href="index.html#sprint">The Human Evaluation Sprint</a>.</p>
